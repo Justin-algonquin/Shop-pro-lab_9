@@ -103,8 +103,10 @@ Sources: Microsoft Azure Pricing Calculator, ExportedEstimate.xlsx (November 202
 | | | | Billing Profile | | | |
 | | | | Total | | 25088.69691428571 | 0 |
 
-As requested, I have reproduced all the information from my previously submitted Word and Excel files in Markdown format. The original text, tables, descriptions, and numerical values have been preserved, with only the formatting adapted to Markdown.
+## Disclaimer
 
-All prices shown are in United States – Dollar ($) USD. This is a summary estimate, not a quote. For up to datehttps://azure.microsoft.com/pricing/calculator/
+All prices shown are in United States dollars (USD). This is a summary estimate, not a quote. For up-to-date pricing information, please visit the [Microsoft Azure Pricing Calculator](https://azure.microsoft.com/pricing/calculator/).
 
+**Original estimate creation date:** November 6, 2026, at 4:15:31 AM UTC.
 
+**Source:** [Original Azure estimate (Excel)](ExportedEstimate.xlsx).
